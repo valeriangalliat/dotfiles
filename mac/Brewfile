@@ -1,4 +1,4 @@
-cask "firefox"
+cask "firefox", pin: true
 cask "ghostty"
 cask "maccy"
 cask "cursor"
